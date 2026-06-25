@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>National Parks</title>
+</head>
+ <nav>
+            <div class="nav__container">
+             <ul class="nav__links">
+                <li><a href="https://www.nps.gov/planyourvisit/event-search.htm" target="blank" class="nav__link">Events</a></li>
+                <li><a href="https://www.nps.gov/index.htm" target ="blank" class="nav__link nav__link--primary">NPS</a></li>
+             </ul> 
+             <div class="searchbar">
+    <form role="search">
+        <input class= "search-input" type="search" name="q" placeholder="Search parks..." oninput="searchParks()">
+    </form>
+</div>
+ <select class="state-filter" onchange="stateFilter()">
+        <option value="">All States</option>
+        <option value="KY">KY</option>
+        <option value="ME">ME</option>
+        <option value="MA">MA</option>
+        <option value="DC">DC</option>
+        <option value="NY">NY</option>
+        <option value="NE">NE</option>
+        <option value="HI">HI</option>
+        <option value="AK">AK</option>
+        <option value="CA">CA</option>
+        <option value="TX">TX</option>
+        <option value="PA">PA</option>
+        <option value="CO">CO</option>
+
+        <option value="GA">GA</option>
+        <option value="TN">TN</option>
+
+        <option value="MO">MO</option>
+        <option value="WI">WI</option>
+        <option value="CT">CT</option>
+        <option value="MD">MD</option>
+
+        <option value="NC">NC</option>
+
+        <option value="NH">NH</option>
+        <option value="NJ">NJ</option>
+        <option value="PA">PA</option>
+        <option value="VA">VA</option>
+
+        <option value="VT">VT</option>
+        <option value="WV">WV</option>
+        <option value="UT">UT</option>
+        <option value="NM">NM</option>
+        <option value="SD">SD</option>
+        <option value="FL">FL</option>
+        <option value="MT">MT</option>
+        <option value="AL">AL</option>
+        <option value="RI">RI</option>
+    </select>
+
+            
+         </div>
+        </nav>
+
+
+<body>
+    
+  <div class="container">
+    <div class="park-list"></div>
+</div>
+
+<script src="index.js"></script>
+</html>
+</body>
+</html>
